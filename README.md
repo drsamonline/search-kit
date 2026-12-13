@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="search-kit — Ranked search over big corpora — an inverted index with prefix and fuzzy matching." width="100%">
+  <img src="assets/readme/card.svg" alt="search-kit: Ranked search over big corpora - an inverted index with prefix and fuzzy matching." width="100%">
 </p>
 <!-- visual:end -->
 
